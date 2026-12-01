@@ -1,99 +1,105 @@
 {
-  "asof": "november 1, 2026",
-  "window": "114 reels \u00b7 May 5 to Oct 31, 2026",
-  "followers": 71000,
+  "asof": "december 1, 2026",
+  "window": "164 reels \u00b7 Jun 5 to Nov 28, 2026",
+  "followers": 79000,
   "source": "meta business suite export, lifetime post data",
   "table": [
     {
       "metric": "total views",
-      "formula": "sum across 114 reels",
-      "value": "17.1M"
+      "formula": "sum across 164 reels",
+      "value": "47.8M"
     },
     {
       "metric": "average views per reel",
       "formula": "total views \u00f7 reels",
-      "value": "149.7K"
+      "value": "291.5K"
     },
     {
       "metric": "median views per reel",
       "formula": "the middle reel",
-      "value": "17K"
+      "value": "10.3K"
     },
     {
       "metric": "views-to-follower ratio",
       "formula": "avg views \u00f7 followers",
-      "value": "2.1x"
+      "value": "3.7x"
     },
     {
       "metric": "engagement rate (by followers)",
       "formula": "(likes + comments + saves + shares) \u00f7 followers, avg per reel",
-      "value": "10.8%"
+      "value": "24.3%"
     },
     {
       "metric": "engagement rate (by views)",
       "formula": "engagements \u00f7 views",
-      "value": "5.14%"
+      "value": "6.59%"
     },
     {
       "metric": "like rate",
       "formula": "likes \u00f7 views",
-      "value": "4.34%"
+      "value": "5.43%"
     },
     {
       "metric": "save rate",
       "formula": "saves \u00f7 views",
-      "value": "0.33%"
+      "value": "0.49%"
     },
     {
       "metric": "share rate",
       "formula": "shares \u00f7 views",
-      "value": "0.45%"
+      "value": "0.65%"
     },
     {
       "metric": "comment rate",
       "formula": "comments \u00f7 views",
-      "value": "0.029%"
+      "value": "0.020%"
     },
     {
       "metric": "new followers from reels",
       "formula": "follows attributed to posts",
-      "value": "10.2K"
+      "value": "17.5K"
     },
     {
       "metric": "hit rate",
       "formula": "reels over 100K \u00f7 reels",
-      "value": "16 of 114 (14%)"
+      "value": "18 of 164 (11%)"
     },
     {
       "metric": "reels over 1M",
       "formula": "count",
-      "value": "3"
+      "value": "6"
     },
     {
       "metric": "posting cadence",
       "formula": "reels \u00f7 days",
-      "value": "114 in 179 days, one every 1.6"
+      "value": "164 in 176 days, one every 1.1"
     },
     {
       "metric": "cpm on a $1,500 reel",
       "formula": "rate \u00f7 avg views \u00d7 1,000",
-      "value": "$10.02"
+      "value": "$5.15"
     },
     {
       "metric": "cost per engagement",
       "formula": "rate \u00f7 avg engagements per reel",
-      "value": "$0.19"
+      "value": "$0.08"
     }
   ],
   "top": [
     {
-      "views": "6.3M",
+      "views": "26.5M",
+      "permalink": "https://www.instagram.com/reel/Dfffl6yiu0u/",
+      "caption": "she's been waiting 25 years to give this lesson. send this to your boy",
+      "date": "2026-11-08"
+    },
+    {
+      "views": "7.3M",
       "permalink": "https://www.instagram.com/reel/DdNGFD3pv4g/",
       "caption": "Finding out who true friends are \ud83d\ude33\ud83d\udc80",
       "date": "2026-09-12"
     },
     {
-      "views": "3M",
+      "views": "5.1M",
       "permalink": "https://www.instagram.com/reel/Deflf2OpPTC/",
       "caption": "Ending veganism one steak at a time \ud83e\udd69",
       "date": "2026-10-14"
@@ -105,33 +111,27 @@
       "date": "2026-07-27"
     },
     {
-      "views": "751.9K",
+      "views": "1.1M",
       "permalink": "https://www.instagram.com/reel/DeR0SS0OEdw/",
       "caption": "Same goes for the guys! Comment your red flags for us to review\ud83d\udea9\ud83d\udea9\ud83d\udea9",
       "date": "2026-10-09"
     },
     {
-      "views": "542.4K",
+      "views": "1.1M",
       "permalink": "https://www.instagram.com/reel/DfH2pNnxPUb/",
       "caption": "These influencers man\u2026",
       "date": "2026-10-30"
-    },
-    {
-      "views": "518.3K",
-      "permalink": "https://www.instagram.com/reel/DZYIyvoJAP7/",
-      "caption": "I can\u2019t believe he said that \ud83d\ude33",
-      "date": "2026-06-09"
     }
   ],
   "totals": {
-    "reels": 114,
-    "views": 17067225.0,
-    "reach": 11726817.0,
-    "engagements": 876933.0,
-    "likes": 740529.0,
-    "comments": 4876.0,
-    "saves": 55508.0,
-    "shares": 76020.0,
-    "follows": 10198.0
+    "reels": 164,
+    "views": 47804848.0,
+    "reach": 30562408.0,
+    "engagements": 3149381.0,
+    "likes": 2595361.0,
+    "comments": 9642.0,
+    "saves": 232563.0,
+    "shares": 311815.0,
+    "follows": 17536.0
   }
 }
